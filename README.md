@@ -5,7 +5,7 @@
 # Library Management System (LMS)
 
 This repository contains the source code for the Library Management System (LMS) developed using .NET C# and Microsoft SQL Server.
-
+.......
 ## Prerequisites
 1. **Visual Studio Code:** Ensure you have Visual Studio Code installed. Download it from [here](https://code.visualstudio.com/).
 2. **.NET SDK:** Install the .NET SDK from [here](https://dotnet.microsoft.com/download).
@@ -22,7 +22,7 @@ This repository contains the source code for the Library Management System (LMS)
    ```
    dotnet restore
    dotnet build
-   dotnet run
+   dotnet run.
    ```
 4. Open your web browser and go to `http://localhost:5000` to access the Library Management System.
 
