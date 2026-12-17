@@ -22,7 +22,7 @@ This repository contains the source code for the Library Management System (LMS)
    ```
    dotnet restore
    dotnet build
-   dotnet run
+   dotnet run.
    ```
 4. Open your web browser and go to `http://localhost:5000` to access the Library Management System.
 
